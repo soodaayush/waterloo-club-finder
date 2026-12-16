@@ -13,12 +13,12 @@
   "cycles": [
     {
       "term": "Winter 2027",
-      "status": "Open",
+      "status": "Closed",
       "opensAt": null,
       "closesAt": "2026-11-05",
       "applyUrl": "https://uwblueprint.org/join-us",
-      "notes": "Winter 2027 applications closed Nov 5, 2026 at 11:59 PM PT (Nov 6, 2:59 AM ET). The site never stated when the window opened. Decisions go out early to mid December, onboarding starts Dec 21. The site says general applications open roughly 2 months before each term starts, so the next window should be around then.",
-      "lastVerified": "2026-11-02",
+      "notes": "Winter 2027 applications closed Nov 5, 2026. Decisions go out early to mid December, onboarding starts in late December. General applications open roughly 2 months before each term, so watch the site for the next window.",
+      "lastVerified": "2026-12-16",
       "source": "Manual"
     }
   ]
