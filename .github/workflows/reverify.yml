@@ -43,7 +43,7 @@ jobs:
         run: npm run reverify -- --limit "${{ inputs.limit || 15 }}"
 
       - name: Open a PR if anything changed
-        if: always()
+        if: hashFiles('reverify-pr-body.md') != ''
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "Re-verify stale orgs against their real sites"
