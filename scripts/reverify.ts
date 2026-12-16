@@ -108,6 +108,20 @@ function parseArgs() {
   };
 }
 
+/**
+ * When there are more candidates than one run can check, move the window each
+ * week. Unchanged and unreadable orgs keep their old lastVerified, so always
+ * taking the oldest would re-check the same ones every time.
+ */
+function pickForThisWeek(candidates: Candidate[], limit: number): Candidate[] {
+  if (candidates.length <= limit) return candidates;
+  // Weeks start Monday (day 0 of the epoch was a Thursday), so a late
+  // Wednesday run still counts toward the same week.
+  const week = Math.floor((Date.now() / 86_400_000 + 3) / 7);
+  const start = (week * limit) % candidates.length;
+  return [...candidates.slice(start), ...candidates.slice(0, start)].slice(0, limit);
+}
+
 function loadCandidates(): Candidate[] {
   const files = fs.readdirSync(ORGS_DIR).filter((f) => f.endsWith(".json"));
   const candidates: Candidate[] = [];
@@ -123,8 +137,7 @@ function loadCandidates(): Candidate[] {
     candidates.push({ file, org });
   }
 
-  // Oldest-verified first, so the most overdue orgs get priority when a run
-  // is capped by --limit.
+  // Oldest-verified first. pickForThisWeek rotates through this order.
   candidates.sort((a, b) =>
     getLatestCycle(a.org).lastVerified.localeCompare(
       getLatestCycle(b.org).lastVerified
@@ -244,7 +257,7 @@ function hasValidConfidence(proposal: Proposal): boolean {
 
 async function main() {
   const { dryRun, limit } = parseArgs();
-  const candidates = loadCandidates().slice(0, limit);
+  const candidates = pickForThisWeek(loadCandidates(), limit);
 
   if (candidates.length === 0) {
     console.log("Nothing stale enough to re-check right now.");

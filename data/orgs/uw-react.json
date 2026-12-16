@@ -13,11 +13,11 @@
   "cycles": [
     {
       "term": "Fall 2026",
-      "status": "Rolling",
+      "status": "Unconfirmed",
       "opensAt": null,
       "closesAt": null,
       "applyUrl": null,
-      "notes": "The Sedra page is gone (404) and the team no longer appears in Sedra's live directory of teams at all, their old domain (uwreact.ca) was already lapsed before that. Couldn't find a working site, Instagram, or contact for them anywhere. Builds fully autonomous FRC robots and runs the annual Robot in 3 Days event, but their current active status is unclear, needs a closer look (LinkedIn, alumni, event listings) before trusting this entry further.",
+      "notes": "Couldn't confirm they're still active. The Sedra page is gone, uwreact.ca has lapsed and there's no working site, Instagram or contact. Known for fully autonomous FRC robots and the Robot in 3 Days event.",
       "lastVerified": "2026-11-02",
       "source": "Manual"
     }

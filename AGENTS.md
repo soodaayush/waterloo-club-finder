@@ -49,6 +49,8 @@ That is what a cycle's `status` / `opensAt` / `closesAt` describe.
   dates, add it as a **separate cycle** with a distinct `term`, e.g.
   `"Fall 2026 exec hiring"`. This is opt-in, not the default.
 
+- Couldn't confirm the team is still active → `Unconfirmed`.
+
 `disciplines` is the skill axis students browse and filter by (Mechanical,
 Electrical, Firmware, Software, Civil, Science, Business). Pick the 1 to 5 a
 member would actually build with. Domain (robotics, aerospace, cars, fintech)

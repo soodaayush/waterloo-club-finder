@@ -3,7 +3,14 @@ import { z } from "zod";
 export const CategoryEnum = z.enum(["DesignTeam", "Club", "CaseComp", "Other"]);
 export type Category = z.infer<typeof CategoryEnum>;
 
-export const StatusEnum = z.enum(["Upcoming", "Open", "Closed", "Rolling"]);
+export const StatusEnum = z.enum([
+  "Upcoming",
+  "Open",
+  "Closed",
+  "Rolling",
+  // Couldn't confirm the team is still active.
+  "Unconfirmed",
+]);
 export type Status = z.infer<typeof StatusEnum>;
 
 export const SourceEnum = z.enum(["Manual", "Community", "Scraped"]);

@@ -154,6 +154,7 @@ export const STATUS_PHRASE: Record<Status, string> = {
   Closed: "Applications closed",
   Upcoming: "Applications open soon",
   Rolling: "Open to join anytime",
+  Unconfirmed: "Not confirmed active",
 };
 
 /** Short label for a status, used on filter chips. */
@@ -162,6 +163,7 @@ export const STATUS_LABEL: Record<Status, string> = {
   Upcoming: "Upcoming",
   Rolling: "No deadline",
   Closed: "Closed",
+  Unconfirmed: "Unconfirmed",
 };
 
 /** Display label for a category (the raw values are PascalCase). */
@@ -177,6 +179,7 @@ const STATUS_URGENCY: Record<string, number> = {
   Upcoming: 1,
   Rolling: 2,
   Closed: 3,
+  Unconfirmed: 4,
 };
 
 /** Sort orgs by how urgently a student should act: open deadlines soonest first. */

@@ -13,11 +13,11 @@
   "cycles": [
     {
       "term": "Fall 2026",
-      "status": "Rolling",
+      "status": "Unconfirmed",
       "opensAt": null,
       "closesAt": null,
       "applyUrl": null,
-      "notes": "The Sedra page is gone (404) and the team no longer appears in Sedra's live directory of teams at all. Email uwsio.team@gmail.com to reach them, that's the only contact left. UW Silica Integrated Optics, working on optical data storage, but their current active status is unclear, needs a closer look before trusting this entry further.",
+      "notes": "Couldn't confirm they're still active. The Sedra page is gone and they're off Sedra's team directory. The only contact left is uwsio.team@gmail.com. Worked on optical data storage.",
       "lastVerified": "2026-11-02",
       "source": "Manual"
     }

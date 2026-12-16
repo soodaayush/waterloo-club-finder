@@ -8,6 +8,8 @@ const STYLES: Record<Cycle["status"], string> = {
   Upcoming:
     "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
   Closed: "bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400",
+  Unconfirmed:
+    "border border-dashed border-gray-400 text-gray-600 dark:text-gray-400",
 };
 
 const DOT_STYLES: Record<Cycle["status"], string> = {
@@ -15,6 +17,7 @@ const DOT_STYLES: Record<Cycle["status"], string> = {
   Rolling: "bg-blue-500",
   Upcoming: "bg-amber-500",
   Closed: "bg-gray-400",
+  Unconfirmed: "bg-gray-400",
 };
 
 export function StatusBadge({ cycle }: { cycle: Cycle }) {
@@ -48,6 +51,8 @@ export function StatusBadge({ cycle }: { cycle: Cycle }) {
     title = cycle.applyUrl
       ? "There's an application form, but no deadline."
       : "No application. Just show up or join the Discord.";
+  } else if (status === "Unconfirmed") {
+    title = "We couldn't confirm this team is still active.";
   } else {
     title = "The application window has passed.";
   }

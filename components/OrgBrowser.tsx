@@ -20,7 +20,7 @@ import {
 } from "@/lib/orgUtils";
 
 const CATEGORY_ORDER: Category[] = ["DesignTeam", "Club", "CaseComp", "Other"];
-const STATUSES: Status[] = ["Open", "Upcoming", "Rolling", "Closed"];
+const STATUSES: Status[] = ["Open", "Upcoming", "Rolling", "Closed", "Unconfirmed"];
 
 const FILTERS_STORAGE_KEY = "clubFinderFilters";
 
@@ -440,6 +440,7 @@ export function OrgBrowser({
             ["bg-blue-500", "Open to join", "No application. Show up to a meeting or join the Discord."],
             ["bg-blue-500", "Apply anytime", "There's an application form, but no deadline."],
             ["bg-gray-400", "Closed", "The application window has passed."],
+            ["bg-gray-400", "Unconfirmed", "We couldn't confirm the team is still active."],
           ].map(([dot, name, desc]) => (
             <li key={name} className="flex items-start gap-2.5">
               <span className={`mt-1.5 size-1.5 shrink-0 rounded-full ${dot}`} />
