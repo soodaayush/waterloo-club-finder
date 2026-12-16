@@ -61,7 +61,7 @@ Each file in `data/orgs/<slug>.json` looks like:
   "cycles": [
     {
       "term": "Fall 2026",
-      "status": "Upcoming", // Upcoming | Open | Closed | Rolling
+      "status": "Upcoming", // Upcoming | Open | Closed | Rolling | Unconfirmed
       "opensAt": null, // "YYYY-MM-DD" or null
       "closesAt": null,
       "applyUrl": null,
