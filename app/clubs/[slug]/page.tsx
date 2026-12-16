@@ -72,6 +72,7 @@ export default async function ClubPage({
     { label: "Website", href: org.links.website },
     { label: "Instagram", href: org.links.instagram },
     { label: "Discord", href: org.links.discord },
+    { label: "Slack", href: org.links.slack },
   ].filter((l): l is { label: LinkLabel; href: string } => Boolean(l.href));
 
   return (
