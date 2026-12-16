@@ -54,7 +54,7 @@ Each file in `data/orgs/<slug>.json` looks like:
   "name": "WAT.ai",
   "category": "DesignTeam", // DesignTeam | Club | CaseComp | Other
   "description": "...",
-  "links": { "website": "...", "instagram": null, "discord": null },
+  "links": { "website": "...", "instagram": null, "discord": null, "slack": null },
   // skill axis, 1-5: Mechanical | Electrical | Firmware | Software | Civil | Science | Business
   "disciplines": ["Software"],
   "tags": ["ai", "machine-learning"], // domain, free-form (robotics, aerospace, ...)

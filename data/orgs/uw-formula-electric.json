@@ -6,7 +6,8 @@
   "links": {
     "website": "https://www.uwfsae.ca/",
     "instagram": "https://www.instagram.com/uwaterlooelectric/",
-    "discord": null
+    "discord": null,
+    "slack": "https://join.slack.com/t/uw-formula-electric/shared_invite/zt-49wqjtrxu-Jf1572kPeb9CgY86gd9uvg"
   },
   "disciplines": ["Mechanical", "Electrical", "Firmware"],
   "tags": ["mechanical", "electrical", "embedded", "electric-vehicles", "automotive", "motorsport"],

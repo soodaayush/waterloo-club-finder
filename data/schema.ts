@@ -76,6 +76,7 @@ export const LinksSchema = z.object({
   website: httpsUrl.nullable(),
   instagram: hostUrl("instagram.com").nullable(),
   discord: hostUrl("discord.gg", "discord.com").nullable(),
+  slack: hostUrl("join.slack.com").nullable().optional(),
 });
 export type Links = z.infer<typeof LinksSchema>;
 

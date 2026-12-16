@@ -1,8 +1,10 @@
-export type LinkLabel = "Website" | "Instagram" | "Discord";
+export type LinkLabel = "Website" | "Instagram" | "Discord" | "Slack";
 
 // Website / Instagram are stroked line icons; Discord is its official brand
 // glyph, which only reads correctly as a filled shape.
 const ICONS: Record<LinkLabel, { d: string; filled?: boolean }> = {
+  // A hash, for Slack channels.
+  Slack: { d: "M10 4 8 20M16 4l-2 16M5 9h15M4 15h15" },
   // Right-pointing arrow, tip on the shaft line and symmetric top/bottom.
   Website: { d: "M4 12h13M13 7l5 5-5 5" },
   Instagram: {
