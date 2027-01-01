@@ -1,13 +1,13 @@
 {
   "aci-student-design-team": [
     "steel-bridge",
-    "uwrs",
     "computer-science-club",
     "uw-concrete-canoe",
     "uw-orbital",
     "uwaterloo-iise",
     "warrior-home",
-    "uwaft"
+    "uwaft",
+    "uw-reality-labs"
   ],
   "baja-sae": [
     "watarrow",
@@ -16,38 +16,38 @@
     "steel-bridge",
     "uw-formula-electric",
     "uw-concrete-toboggan",
-    "battery-workforce-challenge",
-    "uw-concrete-canoe"
-  ],
-  "battery-workforce-challenge": [
-    "uw-formula-electric",
-    "uwaft",
-    "uwnrg",
-    "uw-biotron",
-    "uw-blueprint",
-    "uw-react",
-    "uwrt",
-    "uwasic"
+    "uw-concrete-canoe",
+    "women-in-engineering"
   ],
   "computer-science-club": [
+    "wics",
+    "waterloo-quantum-club",
     "se-soc",
     "waterloo-blockchain",
     "aci-student-design-team",
+    "hack-the-north",
     "uw-data-science-club",
-    "waterloo-hacker-fab",
-    "uwaterloo-iise",
-    "steel-bridge",
-    "industry-4-0"
+    "uw-game-dev-club"
   ],
   "electrium-mobility": [
     "uwaft",
-    "battery-workforce-challenge",
     "midnight-sun",
     "uw-react",
     "igem",
     "watflow",
     "industry-4-0",
-    "uw-vex-u-robotics"
+    "uw-vex-u-robotics",
+    "uw-formula-electric"
+  ],
+  "engineers-without-borders": [
+    "uw-blueprint",
+    "uwaft",
+    "uw-biotron",
+    "uw-ux",
+    "uw-repair-club",
+    "uw-formula-electric",
+    "uw-product-management",
+    "uw-game-dev-club"
   ],
   "formula-nano": [
     "uwnrg",
@@ -58,6 +58,16 @@
     "waterloo-hacker-fab",
     "watbots",
     "uw-vex-u-robotics"
+  ],
+  "hack-the-north": [
+    "waterloo-quantum-club",
+    "computer-science-club",
+    "waterloo-hacker-fab",
+    "waterloo-blockchain",
+    "uw-orbital",
+    "watbots",
+    "aci-student-design-team",
+    "waterloo-rocketry"
   ],
   "igem": [
     "waterloo-alternative-protein-project",
@@ -76,8 +86,8 @@
     "uwaft",
     "uw-biotron",
     "waterloo-rocketry",
-    "se-soc",
-    "wat-ai"
+    "uw-product-management",
+    "engineers-without-borders"
   ],
   "medtechresolve": [
     "uw-biotron",
@@ -90,24 +100,24 @@
     "se-soc"
   ],
   "midnight-sun": [
-    "battery-workforce-challenge",
     "electrium-mobility",
     "steel-bridge",
     "warrior-home",
     "uwrt",
     "se-soc",
     "baja-sae",
-    "uwaft"
+    "uwaft",
+    "uw-formula-electric"
   ],
   "uwrt": [
-    "uwrs",
     "uw-react",
     "uw-biotron",
     "uw-vex-u-robotics",
     "uwnrg",
     "uwaft",
     "watbots",
-    "uw-data-science-club"
+    "uw-data-science-club",
+    "uw-ux"
   ],
   "socratica": [
     "se-soc",
@@ -116,48 +126,48 @@
     "waterloo-alternative-protein-project",
     "warrior-home",
     "waterloo-hacker-fab",
-    "waterloo-blockchain",
-    "igem"
+    "women-in-engineering",
+    "waterloo-quantum-club"
   ],
   "se-soc": [
     "computer-science-club",
     "uwaterloo-iise",
     "socratica",
+    "uw-game-dev-club",
+    "engiqueers",
     "uwasic",
-    "industry-4-0",
-    "uw-blueprint",
-    "uw-data-science-club",
-    "aci-student-design-team"
+    "wics",
+    "industry-4-0"
   ],
   "steel-bridge": [
     "warrior-home",
     "aci-student-design-team",
     "uw-concrete-canoe",
+    "uw-ux",
     "uw-blueprint",
     "uwrt",
-    "wat-street",
-    "watbots",
-    "computer-science-club"
+    "engineers-without-borders",
+    "wat-street"
   ],
   "uw-biotron": [
     "uwnrg",
     "uwrt",
+    "uw-ux",
     "uw-react",
+    "engineers-without-borders",
     "igem",
     "uwasic",
-    "uw-formula-electric",
-    "uw-vex-u-robotics",
-    "uwaft"
+    "uw-repair-club"
   ],
   "uw-blueprint": [
+    "engineers-without-borders",
+    "uw-game-dev-club",
+    "uw-product-management",
+    "uw-ux",
     "uw-reality-labs",
+    "uw-repair-club",
     "uwaft",
-    "uwnrg",
-    "uwhpc",
-    "uw-data-science-club",
-    "uw-react",
-    "uw-biotron",
-    "uw-vex-u-robotics"
+    "uwnrg"
   ],
   "uw-concrete-canoe": [
     "uw-concrete-toboggan",
@@ -171,123 +181,173 @@
   ],
   "uw-concrete-toboggan": [
     "uw-concrete-canoe",
-    "uwrs",
     "uwaft",
     "uw-formula-electric",
     "uw-react",
     "uwrt",
-    "battery-workforce-challenge",
-    "uw-vex-u-robotics"
+    "engineers-without-borders",
+    "uw-vex-u-robotics",
+    "aci-student-design-team"
   ],
   "uw-data-science-club": [
+    "uw-game-dev-club",
+    "uw-repair-club",
     "uwhpc",
+    "uw-ux",
+    "engineers-without-borders",
     "uwaft",
     "uw-blueprint",
-    "uwnrg",
-    "uwrt",
-    "computer-science-club",
-    "uw-reality-labs",
-    "uwasic"
+    "uw-product-management"
   ],
   "uw-formula-electric": [
-    "battery-workforce-challenge",
     "uwaft",
     "uwnrg",
     "uw-biotron",
+    "engineers-without-borders",
     "uw-react",
+    "uw-ux",
     "uwhpc",
-    "uwasic",
-    "uw-vex-u-robotics"
+    "uw-product-management"
+  ],
+  "uw-game-dev-club": [
+    "uw-repair-club",
+    "uw-blueprint",
+    "uw-ux",
+    "uw-data-science-club",
+    "uw-product-management",
+    "uw-reality-labs",
+    "engineers-without-borders",
+    "uwnrg"
   ],
   "uwhpc": [
     "uw-data-science-club",
     "uw-blueprint",
+    "uw-product-management",
     "uw-formula-electric",
+    "engineers-without-borders",
     "uw-reality-labs",
-    "uwasic",
-    "uwsio",
-    "uwaft",
-    "battery-workforce-challenge"
+    "uw-ux",
+    "uwasic"
   ],
   "uwnrg": [
     "uw-biotron",
     "uw-react",
     "uw-formula-electric",
-    "battery-workforce-challenge",
+    "uw-product-management",
     "uwrt",
     "uw-blueprint",
     "uwsio",
-    "uwasic"
+    "uw-game-dev-club"
   ],
   "uw-orbital": [
     "wsrt",
+    "uw-ux",
     "uwaft",
     "warg",
     "uw-reality-labs",
     "uw-biotron",
     "uw-vex-u-robotics",
-    "waterloo-rocketry",
-    "uw-blueprint"
+    "engineers-without-borders"
+  ],
+  "uw-product-management": [
+    "uw-ux",
+    "uw-blueprint",
+    "uw-game-dev-club",
+    "uw-repair-club",
+    "uwnrg",
+    "uwaft",
+    "engineers-without-borders",
+    "uw-reality-labs"
   ],
   "uw-react": [
     "uw-vex-u-robotics",
     "uwrt",
     "uw-biotron",
     "uwnrg",
-    "uwrs",
+    "uw-ux",
     "uwaft",
     "watbots",
-    "uw-formula-electric"
+    "uw-product-management"
   ],
   "uw-reality-labs": [
     "uw-blueprint",
+    "uw-ux",
+    "uw-game-dev-club",
     "uwasic",
+    "uw-product-management",
+    "engineers-without-borders",
     "uw-vex-u-robotics",
-    "uw-orbital",
-    "uw-react",
-    "uwaft",
-    "uwhpc",
-    "uw-data-science-club"
+    "uw-orbital"
+  ],
+  "uw-repair-club": [
+    "uw-game-dev-club",
+    "uw-product-management",
+    "uw-blueprint",
+    "uw-ux",
+    "uw-data-science-club",
+    "uw-biotron",
+    "engineers-without-borders",
+    "uwnrg"
   ],
   "uw-vex-u-robotics": [
     "uw-react",
     "uwrt",
-    "uwrs",
+    "uw-ux",
     "uw-biotron",
     "watbots",
     "uw-reality-labs",
     "uw-orbital",
     "uwnrg"
   ],
+  "uw-ux": [
+    "uw-product-management",
+    "uw-game-dev-club",
+    "uw-blueprint",
+    "uw-vex-u-robotics",
+    "uw-biotron",
+    "uw-reality-labs",
+    "uw-repair-club",
+    "engineers-without-borders"
+  ],
   "uwaft": [
     "uw-formula-electric",
-    "battery-workforce-challenge",
+    "engineers-without-borders",
     "uw-blueprint",
+    "uw-product-management",
     "uw-react",
     "uwrt",
     "uw-orbital",
-    "uw-data-science-club",
-    "uwnrg"
+    "uw-data-science-club"
   ],
   "uwasic": [
     "uw-biotron",
     "uw-reality-labs",
     "uwnrg",
+    "uw-repair-club",
+    "uw-ux",
+    "uw-game-dev-club",
+    "uwaft",
+    "uw-blueprint"
+  ],
+  "engiqueers": [
+    "uwaterloo-iise",
+    "engineers-without-borders",
+    "uw-ux",
+    "women-in-engineering",
+    "uw-game-dev-club",
     "uwaft",
     "uw-blueprint",
-    "uwhpc",
-    "uw-formula-electric",
-    "uw-data-science-club"
+    "uwrt"
   ],
   "uwaterloo-iise": [
+    "engiqueers",
     "se-soc",
     "igem",
     "industry-4-0",
+    "engineers-without-borders",
     "uwaft",
     "uw-data-science-club",
-    "wat-ai",
-    "uwrs",
-    "aci-student-design-team"
+    "wat-ai"
   ],
   "uwsio": [
     "uwnrg",
@@ -297,7 +357,7 @@
     "uw-data-science-club",
     "uw-blueprint",
     "uw-reality-labs",
-    "uw-biotron"
+    "uw-product-management"
   ],
   "warrior-home": [
     "steel-bridge",
@@ -307,17 +367,17 @@
     "warg",
     "uwrt",
     "uw-reality-labs",
-    "uwrs"
+    "uw-ux"
   ],
   "wat-street": [
     "wat-ai",
     "watonomous",
+    "women-in-engineering",
     "waterloo-blockchain",
     "steel-bridge",
     "watbots",
     "uw-blueprint",
-    "uwaft",
-    "warrior-home"
+    "uwaft"
   ],
   "wat-ai": [
     "watonomous",
@@ -336,28 +396,28 @@
     "uw-orbital",
     "uw-biotron",
     "waterloo-rocketry",
-    "uw-vex-u-robotics",
-    "uw-react"
+    "women-in-engineering",
+    "uw-vex-u-robotics"
   ],
   "watbots": [
     "watonomous",
     "wat-ai",
     "warg",
-    "uwrs",
     "uw-react",
     "uw-vex-u-robotics",
     "uwrt",
-    "uw-biotron"
+    "uw-biotron",
+    "watarrow"
   ],
   "warg": [
     "watbots",
-    "uwrs",
     "uw-orbital",
     "waterloo-rocketry",
     "uwrt",
     "uw-vex-u-robotics",
     "watonomous",
-    "uw-reality-labs"
+    "uw-reality-labs",
+    "wsrt"
   ],
   "waterloo-alternative-protein-project": [
     "igem",
@@ -371,33 +431,33 @@
   ],
   "waterloo-blockchain": [
     "computer-science-club",
+    "waterloo-quantum-club",
     "wat-street",
     "waterloo-alternative-protein-project",
+    "hack-the-north",
     "waterloo-hacker-fab",
     "uwaterloo-iise",
-    "industry-4-0",
-    "watbots",
-    "wat-ai"
+    "industry-4-0"
   ],
   "waterloo-hacker-fab": [
+    "waterloo-quantum-club",
+    "hack-the-north",
     "uwnrg",
+    "uw-repair-club",
     "computer-science-club",
     "uwasic",
     "uw-reality-labs",
-    "waterloo-blockchain",
-    "uw-biotron",
-    "igem",
-    "warg"
+    "waterloo-blockchain"
   ],
-  "uwrs": [
-    "uwrt",
-    "uw-vex-u-robotics",
-    "uw-react",
-    "watbots",
-    "warg",
-    "aci-student-design-team",
-    "uw-concrete-toboggan",
-    "uwnrg"
+  "waterloo-quantum-club": [
+    "computer-science-club",
+    "hack-the-north",
+    "waterloo-blockchain",
+    "waterloo-hacker-fab",
+    "wsrt",
+    "uw-repair-club",
+    "uw-orbital",
+    "wat-ai"
   ],
   "waterloo-rocketry": [
     "warg",
@@ -415,19 +475,19 @@
     "uwaft",
     "warg",
     "uw-reality-labs",
+    "waterloo-quantum-club",
     "uw-data-science-club",
-    "uwrs",
     "uw-biotron"
   ],
   "watflow": [
     "watreat",
     "wat-ai",
     "waturbine",
+    "engineers-without-borders",
     "watonomous",
     "uwaft",
     "igem",
-    "uwaterloo-iise",
-    "uw-biotron"
+    "uwaterloo-iise"
   ],
   "watolink": [
     "watonomous",
@@ -466,7 +526,27 @@
     "watolink",
     "watbots",
     "watflow",
-    "battery-workforce-challenge",
-    "warrior-home"
+    "warrior-home",
+    "uwaft"
+  ],
+  "wics": [
+    "women-in-engineering",
+    "computer-science-club",
+    "uw-data-science-club",
+    "se-soc",
+    "uwhpc",
+    "wat-street",
+    "uw-game-dev-club",
+    "wat-ai"
+  ],
+  "women-in-engineering": [
+    "wics",
+    "engineers-without-borders",
+    "engiqueers",
+    "wat-street",
+    "uwaterloo-iise",
+    "watarrow",
+    "wat-ai",
+    "uw-biotron"
   ]
 }

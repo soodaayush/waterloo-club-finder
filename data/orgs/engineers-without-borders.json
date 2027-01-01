@@ -1,0 +1,25 @@
+{
+  "slug": "engineers-without-borders",
+  "name": "Engineers Without Borders (UW EWB)",
+  "category": "Club",
+  "description": "Student chapter with design teams in carbon capture, biochar, and campus stormwater, plus advocacy and community development projects.",
+  "links": {
+    "website": "https://uwaterloo.ewb.ca/",
+    "instagram": "https://www.instagram.com/uwewb/",
+    "discord": "https://discord.gg/Cdws4qAngN"
+  },
+  "disciplines": ["Civil", "Mechanical", "Science"],
+  "tags": ["sustainability", "climate", "community", "social-impact"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": "https://forms.gle/jGWR3sRueedbT91r9",
+      "notes": "The general member form on their Linktree is open with no stated deadline. Join the Discord too. Lead and exec roles use a separate form. WATurbine, listed separately, is also part of EWB.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

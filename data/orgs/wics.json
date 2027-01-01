@@ -1,0 +1,25 @@
+{
+  "slug": "wics",
+  "name": "Women in Computer Science (WiCS)",
+  "category": "Community",
+  "description": "A community for women and non-binary students in computing. The undergrad committee, Little WiCS, runs mentorship, resume critiques, mock interviews, workshops, and socials.",
+  "links": {
+    "website": "https://uwaterloo.ca/women-in-computer-science/little-wics",
+    "instagram": "https://www.instagram.com/uwaterloowics/",
+    "discord": "https://discord.com/invite/2aAEEQP4qs"
+  },
+  "disciplines": ["Software"],
+  "tags": ["cs", "events", "mentorship", "student-society"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "No application. Join the Discord and mailing list (on their Linktree) and come to events. You don't have to be in CS. Some events are only for women and non-binary students. Exec applications for the next term open around the start of the third month of each term, posted on Instagram.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

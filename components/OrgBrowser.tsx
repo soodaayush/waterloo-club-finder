@@ -19,7 +19,13 @@ import {
   sortByUrgency,
 } from "@/lib/orgUtils";
 
-const CATEGORY_ORDER: Category[] = ["DesignTeam", "Club", "CaseComp", "Other"];
+const CATEGORY_ORDER: Category[] = [
+  "DesignTeam",
+  "Club",
+  "Community",
+  "CaseComp",
+  "Other",
+];
 const STATUSES: Status[] = ["Open", "Upcoming", "Rolling", "Closed", "Unconfirmed"];
 
 const FILTERS_STORAGE_KEY = "clubFinderFilters";

@@ -1,0 +1,25 @@
+{
+  "slug": "waterloo-quantum-club",
+  "name": "Waterloo Quantum Club",
+  "category": "Club",
+  "description": "Talks, workshops, and hackathons on quantum computing and physics, including Waterloo's Qiskit Fall Fest.",
+  "links": {
+    "website": "https://uwquantum.com/",
+    "instagram": "https://www.instagram.com/uwquantum/",
+    "discord": "https://discord.gg/HZtSWKrqdE"
+  },
+  "disciplines": ["Software", "Science"],
+  "tags": ["quantum", "physics", "research", "hackathon", "community"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": "https://uwquantum.com/join.html",
+      "notes": "Free and open to all UW students, no experience needed. Create a member account on the join page or just join the Discord. Meets every other Wednesday at 7 PM during the term.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

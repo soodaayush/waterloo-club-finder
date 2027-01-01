@@ -1,6 +1,13 @@
 import { z } from "zod";
 
-export const CategoryEnum = z.enum(["DesignTeam", "Club", "CaseComp", "Other"]);
+export const CategoryEnum = z.enum([
+  "DesignTeam",
+  "Club",
+  // People join for the community (WiE, EngiQueers), not to build a skill.
+  "Community",
+  "CaseComp",
+  "Other",
+]);
 export type Category = z.infer<typeof CategoryEnum>;
 
 export const StatusEnum = z.enum([
@@ -88,8 +95,12 @@ export const OrgSchema = z.object({
   category: CategoryEnum,
   description: z.string().min(1).max(400),
   links: LinksSchema,
-  disciplines: z.array(DisciplineEnum).min(1).max(5),
+  // May be empty for Community orgs only, see the refine below.
+  disciplines: z.array(DisciplineEnum).max(5),
   tags: z.array(z.string().min(1).max(30)).max(12).default([]),
   cycles: z.array(CycleSchema).min(1),
+}).refine((o) => o.category === "Community" || o.disciplines.length > 0, {
+  path: ["disciplines"],
+  message: "pick at least one discipline (only Community orgs can have none)",
 });
 export type Org = z.infer<typeof OrgSchema>;

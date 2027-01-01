@@ -170,6 +170,7 @@ export const STATUS_LABEL: Record<Status, string> = {
 export const CATEGORY_LABEL: Record<string, string> = {
   DesignTeam: "Design Team",
   Club: "Club",
+  Community: "Community",
   CaseComp: "Case Comp",
   Other: "Other",
 };

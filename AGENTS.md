@@ -56,3 +56,7 @@ Electrical, Firmware, Software, Civil, Science, Business). Pick the 1 to 5 a
 member would actually build with. Domain (robotics, aerospace, cars, fintech)
 goes in `tags`, not here. `disciplines` plus `tags` also drive the "Related
 teams" list on each page.
+
+Use category `Community` for groups people join for the community, not to build
+a skill (WiE, EngiQueers). It's the only category that can leave `disciplines`
+empty. Don't pad it with disciplines just to show up under a filter.

@@ -1,0 +1,25 @@
+{
+  "slug": "women-in-engineering",
+  "name": "Women in Engineering (WiE)",
+  "category": "Community",
+  "description": "A community for women and non-binary engineering students, with mentorship, a hackathon, drop-in office hours, and youth outreach.",
+  "links": {
+    "website": "https://uwaterloo.ca/women-in-engineering/",
+    "instagram": "https://www.instagram.com/uwaterloowie/",
+    "discord": "https://discord.gg/zjfm7vMeJk"
+  },
+  "disciplines": [],
+  "tags": ["mentorship", "events", "outreach", "student-society"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "No application. Join the Discord or mailing list (on their Linktree) and come to events or office hours. Undergrad committee applications are closed right now. You can also volunteer by emailing wie@engsoc.uwaterloo.ca.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}
