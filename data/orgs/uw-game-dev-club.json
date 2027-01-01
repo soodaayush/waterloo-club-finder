@@ -1,0 +1,25 @@
+{
+  "slug": "uw-game-dev-club",
+  "name": "UW Game Development Club",
+  "category": "Club",
+  "description": "A community for making games, with a game jam every term open to programmers, artists, designers, and total beginners.",
+  "links": {
+    "website": "https://linktr.ee/uwgdc",
+    "instagram": "https://www.instagram.com/uwgamedev/",
+    "discord": "https://discord.gg/tHEXh9d"
+  },
+  "disciplines": ["Software"],
+  "tags": ["game-dev", "game-jam", "design", "programming", "community"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "Join the Discord, no application and no experience needed. The game jam each term has its own sign-up form. The Winter 2027 jam isn't posted yet.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

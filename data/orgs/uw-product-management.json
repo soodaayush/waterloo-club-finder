@@ -1,0 +1,25 @@
+{
+  "slug": "uw-product-management",
+  "name": "UW Product Management (UW PM)",
+  "category": "Club",
+  "description": "A product management community that runs the annual ProdCon conference, a newsletter, and a podcast.",
+  "links": {
+    "website": "https://linktr.ee/uwaterloopm",
+    "instagram": "https://www.instagram.com/uwaterloopm/",
+    "discord": "https://discord.gg/BtTchauXVY"
+  },
+  "disciplines": ["Business", "Software"],
+  "tags": ["product", "events", "career", "community"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "Join the Discord and come to events, no application. To work on the team itself (engineering, design, logistics, marketing, or a VP role) you apply each term. Winter 2027 team applications closed Nov 30.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

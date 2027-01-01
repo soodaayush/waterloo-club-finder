@@ -1,0 +1,25 @@
+{
+  "slug": "uw-repair-club",
+  "name": "UW Repair Club",
+  "category": "Club",
+  "description": "A student-run repair community with soldering stations, diagnostic gear, and sewing tools, where you learn to fix your own electronics, clothing, bikes, and more.",
+  "links": {
+    "website": "https://uwrepair.club/",
+    "instagram": "https://www.instagram.com/uwrepairclub/",
+    "discord": "https://discord.gg/m6d296pbj4"
+  },
+  "disciplines": ["Electrical", "Mechanical"],
+  "tags": ["hardware", "electronics", "repair", "sustainability", "fabrication"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "Drop in to the weekly session, Thursdays 6 to 8 PM in E7-1401, and join the Discord. No application. If you want to help run sessions as a peer repair mentor, there's a W27 volunteer interest form on their Linktree.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

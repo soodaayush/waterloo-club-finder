@@ -1,0 +1,25 @@
+{
+  "slug": "engiqueers",
+  "name": "UWaterloo EngiQueers",
+  "category": "Club",
+  "description": "A social group for queer engineering students that's open to everyone. Affiliated with EngSoc and a chapter of EngiQueers Canada.",
+  "links": {
+    "website": "https://linktr.ee/uwengiqueers",
+    "instagram": "https://www.instagram.com/uwengiqueers/",
+    "discord": "https://discord.gg/7HcApyPXhy"
+  },
+  "disciplines": ["Mechanical", "Electrical", "Software", "Civil"],
+  "tags": ["community", "lgbtq", "events", "student-society"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "Drop in, no application. Their Instagram lists meetings on Mondays, 6 to 9 PM in POETS. Join the Discord for updates.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

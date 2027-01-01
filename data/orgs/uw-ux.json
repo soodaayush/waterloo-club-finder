@@ -1,0 +1,25 @@
+{
+  "slug": "uw-ux",
+  "name": "UW/UX",
+  "category": "Club",
+  "description": "A UX and product design community that runs talks, workshops, mentorship, and the Spark design conference.",
+  "links": {
+    "website": "https://linktr.ee/uwux",
+    "instagram": "https://www.instagram.com/uw_ux/",
+    "discord": "https://discord.gg/AhBVDFUfJG"
+  },
+  "disciplines": ["Software"],
+  "tags": ["design", "ux", "product", "events", "community"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Rolling",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "Join the Discord and come to events, no application. Winter 2027 exec applications closed Dec 7.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}

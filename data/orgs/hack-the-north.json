@@ -1,0 +1,25 @@
+{
+  "slug": "hack-the-north",
+  "name": "Hack the North",
+  "category": "Club",
+  "description": "The student team that plans and runs Canada's biggest hackathon, held at Waterloo every September with 1,000+ hackers.",
+  "links": {
+    "website": "https://hackthenorth.com/",
+    "instagram": "https://www.instagram.com/hackthenorth/",
+    "discord": null
+  },
+  "disciplines": ["Software", "Business"],
+  "tags": ["hackathon", "events", "web-dev", "design", "community"],
+  "cycles": [
+    {
+      "term": "Winter 2027",
+      "status": "Upcoming",
+      "opensAt": null,
+      "closesAt": null,
+      "applyUrl": null,
+      "notes": "This is for joining the organizing team, not attending. Last year's organizer applications closed Jan 29, 2026, so watch for the next round in January. No 2027 dates posted yet. Past roles include frontend, backend and design. To attend as a hacker, apply separately on the site. Applications for the September 2026 event are closed.",
+      "lastVerified": "2027-01-01",
+      "source": "Manual"
+    }
+  ]
+}
