@@ -18,13 +18,13 @@
   ],
   "cycles": [
     {
-      "term": "Fall 2026",
-      "status": "Closed",
+      "term": "Winter 2027",
+      "status": "Upcoming",
       "opensAt": null,
-      "closesAt": "2026-09-18",
+      "closesAt": null,
       "applyUrl": null,
-      "notes": "General admission ended September 18 at 11:59 PM EST. The careers page still lists the General Member role, so late applicants can email hello@watonomous.ca. Each division (Autonomous Software, Autonomous Platform, Business Operations) runs its own onboarding. WATcloud onboards separately through cloud.watonomous.ca. For website, sales, or graphic design roles, email the team directly.",
-      "lastVerified": "2026-11-02",
+      "notes": "Fall 2026 general admission closed Sep 18. A Dec 31 Instagram post says W27 applications are out soon, no date yet. The general application lives at watonomous.ca/careers, so check there or @watonomous. Divisions (Autonomous Software, Autonomous Platform, Business Operations) onboard separately, and WATcloud onboards through cloud.watonomous.ca.",
+      "lastVerified": "2027-01-01",
       "source": "Manual"
     }
   ]

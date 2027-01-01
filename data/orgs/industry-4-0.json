@@ -13,12 +13,12 @@
   "cycles": [
     {
       "term": "Fall 2026",
-      "status": "Rolling",
+      "status": "Closed",
       "opensAt": null,
-      "closesAt": null,
+      "closesAt": "2026-10-04",
       "applyUrl": null,
-      "notes": "Email industry4team@uwaterloo.ca to join. Student-run team that promotes Management Engineering and organizes the I4 Challenge for high schoolers.",
-      "lastVerified": "2026-11-02",
+      "notes": "Fall 2026 recruiting was a dated application open to first-years, closed Oct 4. No Winter 2027 round posted yet. Watch @uwindustry4.0 or email industry4team@uwaterloo.ca. Also runs the I4 Challenge design comp.",
+      "lastVerified": "2027-01-01",
       "source": "Manual"
     }
   ]
