@@ -16,7 +16,8 @@ const DISCIPLINE_OPTIONS: { value: Discipline; label: string; blurb: string }[] 
 
 const CATEGORY_OPTIONS: { value: Category; label: string; blurb: string }[] = [
   { value: "DesignTeam", label: "A build team", blurb: "Robots, cars, rockets, satellites, the whole thing" },
-  { value: "Club", label: "A community club", blurb: "Lower-commitment, social, skill-building" },
+  { value: "Club", label: "A club", blurb: "Lower-commitment, social, skill-building" },
+  { value: "Community", label: "A community group", blurb: "Mentorship, socials, people like you" },
   { value: "CaseComp", label: "A case comp team", blurb: "Competitive, project-based, time-boxed" },
   { value: "Other", label: "Something else", blurb: "Doesn't fit the usual mould" },
 ];
@@ -46,6 +47,8 @@ export function QuizClient({ orgs }: { orgs: QuizOrg[] }) {
     )
   );
 
+  const hasCommunity = orgs.some((o) => o.category === "Community");
+
   const resultsHref = `/?${new URLSearchParams({
     ...(discipline ? { d: discipline } : {}),
     ...(category ? { c: category } : {}),
@@ -74,7 +77,7 @@ export function QuizClient({ orgs }: { orgs: QuizOrg[] }) {
           Not sure where to start?
         </h1>
         <p className="text-foreground/60">
-          Two quick questions, then a filtered list. Nothing&apos;s saved,
+          A quick question or two, then a filtered list. Nothing&apos;s saved,
           answer honestly or just click around.
         </p>
       </header>
@@ -92,6 +95,7 @@ export function QuizClient({ orgs }: { orgs: QuizOrg[] }) {
                 type="button"
                 onClick={() => {
                   setDiscipline(opt.value);
+                  setCategory(null);
                   setStep(1);
                 }}
                 className="flex cursor-pointer flex-col items-start gap-0.5 rounded-xl border border-border bg-surface p-4 text-left transition hover:-translate-y-0.5 hover:border-accent hover:text-accent hover:shadow-md"
@@ -100,6 +104,24 @@ export function QuizClient({ orgs }: { orgs: QuizOrg[] }) {
                 <span className="text-sm text-foreground/50">{opt.blurb}</span>
               </button>
             ))}
+            {/* Community orgs can have no disciplines, so this answer picks the
+                category directly and skips the second question. */}
+            {hasCommunity && (
+              <button
+                type="button"
+                onClick={() => {
+                  setDiscipline(null);
+                  setCategory("Community");
+                  setStep(2);
+                }}
+                className="flex cursor-pointer flex-col items-start gap-0.5 rounded-xl border border-border bg-surface p-4 text-left transition hover:-translate-y-0.5 hover:border-accent hover:text-accent hover:shadow-md"
+              >
+                <span className="font-medium">Meeting people</span>
+                <span className="text-sm text-foreground/50">
+                  Mentorship, socials, finding your crowd
+                </span>
+              </button>
+            )}
           </div>
         </fieldset>
       )}
@@ -156,9 +178,11 @@ export function QuizClient({ orgs }: { orgs: QuizOrg[] }) {
           <p className="text-foreground/70">
             Here&apos;s what matches{" "}
             <span className="font-medium text-foreground">
-              {DISCIPLINE_OPTIONS.find((o) => o.value === discipline)?.label.toLowerCase()}
+              {discipline
+                ? DISCIPLINE_OPTIONS.find((o) => o.value === discipline)?.label.toLowerCase()
+                : "meeting people"}
             </span>
-            {category && (
+            {discipline && category && (
               <>
                 {" "}
                 on{" "}

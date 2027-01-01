@@ -1,15 +1,15 @@
 {
   "slug": "women-in-engineering",
   "name": "Women in Engineering (WiE)",
-  "category": "Club",
+  "category": "Community",
   "description": "A community for women and non-binary engineering students, with mentorship, a hackathon, drop-in office hours, and youth outreach.",
   "links": {
     "website": "https://uwaterloo.ca/women-in-engineering/",
     "instagram": "https://www.instagram.com/uwaterloowie/",
     "discord": "https://discord.gg/zjfm7vMeJk"
   },
-  "disciplines": ["Mechanical", "Electrical", "Software", "Civil"],
-  "tags": ["community", "mentorship", "events", "outreach", "student-society"],
+  "disciplines": [],
+  "tags": ["mentorship", "events", "outreach", "student-society"],
   "cycles": [
     {
       "term": "Winter 2027",

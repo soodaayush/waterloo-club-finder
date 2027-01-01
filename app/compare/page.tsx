@@ -134,7 +134,7 @@ export default async function ComparePage({
               />
               <Row
                 label="Disciplines"
-                cells={orgs.map((org) => org.disciplines.join(", "))}
+                cells={orgs.map((org) => org.disciplines.join(", ") || "None")}
               />
               <Row
                 label="Opens"
